@@ -1,0 +1,10 @@
+{
+ "name": "voice",
+ "tier": 2,
+ "skills": [
+  "tts_cmd.py"
+ ],
+ "extra_root": [],
+ "pip": [],
+ "note": ""
+}

@@ -1,0 +1,44 @@
+{
+ "system": {
+  "tier": 2,
+  "skills": [
+   "system.py",
+   "sysinfo.py",
+   "procman.py",
+   "winmgr.py",
+   "audio_out.py",
+   "screenshot.py",
+   "settings_cmd.py"
+  ]
+ },
+ "web": {
+  "tier": 2,
+  "skills": [
+   "browser.py",
+   "web.py",
+   "media.py"
+  ]
+ },
+ "notes": {
+  "tier": 2,
+  "skills": [
+   "memory.py",
+   "tidy_cmd.py",
+   "about_cmd.py",
+   "docs_cmd.py",
+   "files.py"
+  ]
+ },
+ "voice": {
+  "tier": 2,
+  "skills": [
+   "tts_cmd.py"
+  ]
+ },
+ "mail": {
+  "tier": 2,
+  "skills": [
+   "mail.py"
+  ]
+ }
+}

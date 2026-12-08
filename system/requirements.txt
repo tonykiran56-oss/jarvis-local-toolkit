@@ -1,0 +1,6 @@
+# Группа «system» (tier 2). Требует ядро Jarvis Local Shell.
+Pillow
+comtypes
+psutil
+pycaw
+pywin32

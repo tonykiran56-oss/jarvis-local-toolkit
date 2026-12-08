@@ -1,0 +1,24 @@
+{
+ "name": "system",
+ "tier": 2,
+ "skills": [
+  "system.py",
+  "sysinfo.py",
+  "procman.py",
+  "winmgr.py",
+  "audio_out.py",
+  "screenshot.py",
+  "settings_cmd.py"
+ ],
+ "extra_root": [
+  "watch.py"
+ ],
+ "pip": [
+  "Pillow",
+  "comtypes",
+  "psutil",
+  "pycaw",
+  "pywin32"
+ ],
+ "note": ""
+}

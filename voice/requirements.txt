@@ -1,0 +1,2 @@
+# Группа «voice» (tier 2). Требует ядро Jarvis Local Shell.
+

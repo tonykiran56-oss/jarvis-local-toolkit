@@ -1,0 +1,16 @@
+{
+ "name": "web",
+ "tier": 2,
+ "skills": [
+  "browser.py",
+  "web.py",
+  "media.py"
+ ],
+ "extra_root": [],
+ "pip": [
+  "keyboard",
+  "psutil",
+  "pywin32"
+ ],
+ "note": ""
+}

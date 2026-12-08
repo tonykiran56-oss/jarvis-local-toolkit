@@ -1,0 +1,10 @@
+{
+ "name": "mail",
+ "tier": 2,
+ "skills": [
+  "mail.py"
+ ],
+ "extra_root": [],
+ "pip": [],
+ "note": "только чтение заголовков; пароль только через secrets_store"
+}

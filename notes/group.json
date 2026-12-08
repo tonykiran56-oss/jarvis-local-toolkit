@@ -1,0 +1,14 @@
+{
+ "name": "notes",
+ "tier": 2,
+ "skills": [
+  "memory.py",
+  "tidy_cmd.py",
+  "about_cmd.py",
+  "docs_cmd.py",
+  "files.py"
+ ],
+ "extra_root": [],
+ "pip": [],
+ "note": ""
+}

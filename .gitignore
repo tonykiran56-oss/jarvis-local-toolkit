@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.bak
+*.log
+settings.json
+secrets*
+*token*
+.env
+gitleaks.exe

@@ -1,0 +1,4 @@
+# Группа «web» (tier 2). Требует ядро Jarvis Local Shell.
+keyboard
+psutil
+pywin32
