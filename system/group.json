@@ -20,5 +20,22 @@
   "pycaw",
   "pywin32"
  ],
- "note": ""
+ "note": "",
+ "enable": {
+  "first": [
+   "procman",
+   "winmgr",
+   "audio_out",
+   "sysinfo"
+  ],
+  "last": [
+   "screenshot"
+  ]
+ },
+ "overlaps": [
+  "диагностик => act_taskmgr (skills.system) | act_sys_diagnostics (skills.sysinfo)",
+  "температур => act_temperature (skills.system) | act_sys_temperature (skills.sysinfo)",
+  "что ест память => act_sys_top (skills.sysinfo) | act_top_mem (skills.procman)",
+  "что тормозит => act_sys_top (skills.sysinfo) | act_top_cpu (skills.procman)"
+ ]
 }

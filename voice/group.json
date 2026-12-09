@@ -6,5 +6,12 @@
  ],
  "extra_root": [],
  "pip": [],
- "note": ""
+ "note": "",
+ "enable": {
+  "first": [],
+  "last": [
+   "tts_cmd"
+  ]
+ },
+ "overlaps": []
 }

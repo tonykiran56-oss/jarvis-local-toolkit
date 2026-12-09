@@ -10,5 +10,15 @@
  ],
  "extra_root": [],
  "pip": [],
- "note": ""
+ "note": "",
+ "enable": {
+  "first": [
+   "tidy_cmd",
+   "about_cmd"
+  ],
+  "last": [
+   "docs_cmd"
+  ]
+ },
+ "overlaps": []
 }

@@ -12,5 +12,12 @@
   "psutil",
   "pywin32"
  ],
- "note": ""
+ "note": "",
+ "enable": {
+  "first": [
+   "browser"
+  ],
+  "last": []
+ },
+ "overlaps": []
 }

@@ -27,7 +27,7 @@ python skills_manifest.py --lock
 python tests\test_phrases.py
 ```
 
-Existing files are never overwritten unless you pass `--force`. Add the Jarvis folder's `skills_enabled.json` entries only if you changed the defaults.
+Existing files are never overwritten unless you pass `--force`. The installer also adds the group's skills to `skills_enabled.json` (a `.bak` copy is made first) and the group's known command overlaps to `tests\known_overlaps.txt`. Run it inside the activated venv so `--pip` installs there.
 
 ## Safety
 

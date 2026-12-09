@@ -6,5 +6,12 @@
  ],
  "extra_root": [],
  "pip": [],
- "note": "только чтение заголовков; пароль только через secrets_store"
+ "note": "только чтение заголовков; пароль только через secrets_store",
+ "enable": {
+  "first": [
+   "mail"
+  ],
+  "last": []
+ },
+ "overlaps": []
 }
