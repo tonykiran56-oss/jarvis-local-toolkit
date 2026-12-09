@@ -1,0 +1,26 @@
+{
+ "name": "wellbeing",
+ "tier": 3,
+ "skills": [
+  "health.py",
+  "proactive.py"
+ ],
+ "extra_root": [
+  "pilot.py",
+  "tg_control.py",
+  "vlm.py",
+  "watch.py"
+ ],
+ "pip": [
+  "psutil",
+  "pywin32"
+ ],
+ "note": "tg_control, proactive, pilot, health проверены вручную (секретов нет, токен только из переменных среды). Нужны модули ядра (smart_mode, events, memory_db, context, followup_core, procutil, settings). Без группы system молчат правила температуры и дисков; /run в Telegram требует группу smart (work_mode.py). alerts.py не публикуется: личные списки тем (TON, персоны) и зависимость от work_mode.",
+ "enable": {
+  "first": [
+   "proactive"
+  ],
+  "last": []
+ },
+ "overlaps": []
+}

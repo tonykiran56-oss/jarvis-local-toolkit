@@ -40,5 +40,12 @@
   "skills": [
    "mail.py"
   ]
+ },
+ "wellbeing": {
+  "tier": 3,
+  "skills": [
+   "health.py",
+   "proactive.py"
+  ]
  }
 }

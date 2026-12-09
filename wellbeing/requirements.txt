@@ -1,0 +1,3 @@
+# Группа «wellbeing» (tier 3). Требует ядро Jarvis Local Shell.
+psutil
+pywin32
