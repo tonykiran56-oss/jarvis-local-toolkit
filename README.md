@@ -4,8 +4,11 @@ Skill groups for [Jarvis Local Shell](https://github.com/tonykiran56-oss/jarvis-
 voice shell for Windows. This repository is **not standalone**: install the core first (see its README), then add the groups you need.
 
 Not affiliated with Marvel/Disney; "Jarvis" here is only a working name inspired by the J.A.R.V.I.S. concept.
+The assistant's name and wake words are configurable in the core (see "Core and persona" in its README).
 
-## Groups (tier 2: light, depend only on the core and common pip packages)
+## Groups
+
+Tier 2: light, depend only on the core and common pip packages.
 
 | Group | What it adds (Russian voice commands, English pack via the core `language` setting) |
 |---|---|
@@ -15,7 +18,13 @@ Not affiliated with Marvel/Disney; "Jarvis" here is only a working name inspired
 | `voice` | switch spoken replies on/off |
 | `mail` | read-only mail headers (counts, senders, subjects); the password goes to the Windows secrets store, never to settings.json |
 
-Heavier groups (screen reading/OCR, local model modes, Telegram and proactive alerts) are not published yet.
+Heavier groups, **not installed unless you choose them** (need more memory, extra programs or models; read the code first):
+
+| Group | What it adds |
+|---|---|
+| `wellbeing` | proactive reminders (water, eyes, stretch, disk, temperature), app-time "pilot", optional Telegram control. Needs the core; temperature and disk rules need `system`, Telegram `/run` needs a work-mode script. The bot token comes only from the `TG_BOT_TOKEN` and `TG_CHAT_ID` environment variables or the Windows secrets store, never from files in this repository |
+| `screen` | reads the screen (Windows OCR, window text via UI Automation, optional local vision model) and can click buttons in windows. Screen and window text is treated as data, never as instructions; clicks are whitelist-based and confirmed; screenshots are never sent anywhere. Extra pip packages (`winrt-*`, `uiautomation`, ...) |
+| `smart` | local language-model modes (fast / code / deep), second-PC cluster, GPU modes, work-mode launcher. Needs llama.cpp or KoboldCpp and GGUF models, which are **not** included (KoboldCpp is AGPL: link only). Needs 16 GB RAM or more for comfortable use |
 
 ## Install a group
 
@@ -36,4 +45,4 @@ without a skill whitelist and verifies skill hashes (`skills_manifest.py --lock`
 
 ## License
 
-Apache-2.0 (see `LICENSE`). Alpha quality: tested on the author's Windows 10 machines.
+Apache-2.0 (see `LICENSE`). Alpha quality: tested on the author's Windows 10 machines. Third-party packages, models and voices keep their own licenses (see `THIRD_PARTY_LICENSES.md` in the core repository).

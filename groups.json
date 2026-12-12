@@ -41,6 +41,27 @@
    "mail.py"
   ]
  },
+ "screen": {
+  "tier": 3,
+  "skills": [
+   "ocr_cmd.py",
+   "uia_cmd.py",
+   "uia_click.py",
+   "look_cmd.py",
+   "vision.py",
+   "vlm_cmd.py"
+  ]
+ },
+ "smart": {
+  "tier": 3,
+  "skills": [
+   "code_mode.py",
+   "cluster_cmd.py",
+   "dispatcher_cmd.py",
+   "gpu_cmd.py",
+   "work_mode.py"
+  ]
+ },
  "wellbeing": {
   "tier": 3,
   "skills": [

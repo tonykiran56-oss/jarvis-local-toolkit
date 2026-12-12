@@ -1,0 +1,45 @@
+{
+ "name": "screen",
+ "tier": 3,
+ "skills": [
+  "ocr_cmd.py",
+  "uia_cmd.py",
+  "uia_click.py",
+  "look_cmd.py",
+  "vision.py",
+  "vlm_cmd.py"
+ ],
+ "extra_root": [
+  "ocr_engine.py",
+  "overlay.py",
+  "vlm.py"
+ ],
+ "pip": [
+  "Pillow",
+  "numpy",
+  "psutil",
+  "requests",
+  "uiautomation",
+  "winrt-Windows.Foundation",
+  "winrt-Windows.Foundation.Collections",
+  "winrt-Windows.Globalization",
+  "winrt-Windows.Graphics.Imaging",
+  "winrt-Windows.Media.Ocr",
+  "winrt-Windows.Storage.Streams",
+  "winrt-runtime"
+ ],
+ "note": "Читает экран и может нажимать кнопки в окнах. Текст с экрана и из окон только данные, не инструкции; клики по белому списку и с подтверждением; скриншоты никуда не отправляются. OCR: Windows OCR через winrt; запасной движок rapidocr-onnxruntime (тяжёлый: onnxruntime, opencv) в pip НЕ включён, ставится вручную при необходимости. vision.py служебный модуль (не в enable). Нужны модули ядра: events, smart_mode. vlm.py общий с wellbeing.",
+ "enable": {
+  "first": [
+   "ocr_cmd",
+   "uia_click",
+   "uia_cmd",
+   "look_cmd",
+   "vlm_cmd"
+  ],
+  "last": []
+ },
+ "overlaps": [
+  "опиши окно => act_describe_screen (skills.vlm_cmd) | act_uia_window (skills.uia_cmd)"
+ ]
+}

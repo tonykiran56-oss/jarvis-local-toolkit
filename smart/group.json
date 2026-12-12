@@ -1,0 +1,27 @@
+{
+ "name": "smart",
+ "tier": 3,
+ "skills": [
+  "code_mode.py",
+  "cluster_cmd.py",
+  "dispatcher_cmd.py",
+  "gpu_cmd.py",
+  "work_mode.py"
+ ],
+ "extra_root": [
+  "dispatcher.py"
+ ],
+ "pip": [
+  "requests"
+ ],
+ "note": "Локальные модели и кластер: нужны KoboldCpp/llama.cpp и GGUF-модели (не входят; KoboldCpp AGPL, только ссылка). work_mode.py запускается из Telegram-команды /run (группа wellbeing, tg_control). Нужны модули ядра: commands, smart_mode, procutil.",
+ "enable": {
+  "first": [
+   "cluster_cmd",
+   "gpu_cmd",
+   "dispatcher_cmd"
+  ],
+  "last": []
+ },
+ "overlaps": []
+}

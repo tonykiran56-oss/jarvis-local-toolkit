@@ -1,0 +1,2 @@
+# Группа «smart» (tier 3). Требует ядро Jarvis Local Shell.
+requests
