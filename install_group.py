@@ -14,6 +14,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+CORE_ENABLED = ["selftest", "status_cmd", "followup_cmd", "ctx_cmd", "more_cmd", "memory_review", "@macros", "scenario_cmd"]
 
 
 def update_enabled(target, g, apply):
@@ -21,10 +22,14 @@ def update_enabled(target, g, apply):
     path = os.path.join(target, "skills_enabled.json")
     en = g.get("enable") or {}
     if not os.path.exists(path):
-        print("skills_enabled.json не найден: добавьте навыки вручную:", en)
-        return
-    with open(path, encoding="utf-8") as f:
-        data = json.load(f)
+        # файла нет (чистая копия ядра): создаём со списком навыков-ядра, как в examples\\skills_enabled.example.json
+        print("skills_enabled.json не найден: " + ("создаю" if apply else "будет создан") + " со стандартным списком ядра")
+        data = {"first": list(CORE_ENABLED), "last": [], "ignore": ["hwctl", "security"], "verify": "warn"}
+        created = True
+    else:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        created = False
     present = set(data.get("first", [])) | set(data.get("last", [])) | set(data.get("ignore", []))
     present |= {x.lstrip("@") for x in present}
     changed = False
@@ -36,8 +41,9 @@ def update_enabled(target, g, apply):
             data.setdefault(key, []).append(name)
             present.add(name)
             changed = True
-    if changed and apply:
-        shutil.copy2(path, path + ".bak")
+    if (changed or created) and apply:
+        if not created:
+            shutil.copy2(path, path + ".bak")
         with open(path, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
             f.write("\n")
